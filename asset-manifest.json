@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/EventsReminder/static/css/main.a4a03437.css",
+    "main.js": "/EventsReminder/static/js/main.a30a1c02.js",
+    "static/js/453.c495903f.chunk.js": "/EventsReminder/static/js/453.c495903f.chunk.js",
+    "index.html": "/EventsReminder/index.html",
+    "main.a4a03437.css.map": "/EventsReminder/static/css/main.a4a03437.css.map",
+    "main.a30a1c02.js.map": "/EventsReminder/static/js/main.a30a1c02.js.map",
+    "453.c495903f.chunk.js.map": "/EventsReminder/static/js/453.c495903f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a4a03437.css",
+    "static/js/main.a30a1c02.js"
+  ]
+}
